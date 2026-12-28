@@ -1,5 +1,7 @@
 # Rankers
 
+[View live website](https://nashegl01.github.io/Rankers-A-music-ranking-website/structure/home.html)
+
 A website where you can search for albums and rank the songs from most favorite to least favorite.
 
 ## Version 1
